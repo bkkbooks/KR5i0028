@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR5i0028/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5i0028/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 浮黎鼻祖金華祕訣
+  date: '2015-08-29 17:49:28.450840'
+  source:
+    repository: kanripo
+    path: KR5i0028
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0028_001-CK-KZ.yaml, hash: 'sha256:48e697638de3d0b791e87822ed41cc66a35866168d0758e01c559c973f031249'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0028_001-CK-KZ.markers.yaml, hash: 'sha256:52a6b5d2140eacd7d2f1b4ef50697953c5441181c54bc19f66c399f767a096fa'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0028_01p025a
+    span:
+    - body
+    - 0
+    - 3664
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:d96d9251ac1bfed798fef8478643db08e1dc55e2570ec9281698d82a8c8b0c6d

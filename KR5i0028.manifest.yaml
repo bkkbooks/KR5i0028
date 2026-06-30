@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR5i0028/v1
+canonical_location: https://kanripo.org/bkk/KR5i0028/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 浮黎鼻祖金華祕訣
+  identifiers:
+    alt_id:
+    - JY111
+  date: '2015-08-29 17:49:28.450840'
+  source:
+    repository: kanripo
+    path: KR5i0028
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  base_edition: CK-KZ
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: CK-KZ
+  label: 【重刊道藏輯要】
+- short: CK-KZ-jye
+- short: YP-C
+  label: 【原版道藏輯要】
+- short: KR5i0028
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0028_001.yaml, hash: 'sha256:3be13a2ccf7799284361b606408177279361a8a9d15e6daf67efbd935d1b5778'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0028_001.markers.yaml, hash: 'sha256:7f1ae71b7e455386d1e707d6df6016d70205a3037b4684e8f3f98b8602a0d772'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0028_01p025a
+    span:
+    - body
+    - 0
+    - 3664
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:397c3370493f984dd9f494b6323846832729fb468253f9b94a468c068c8fabe7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
